@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Frase Cute</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #c9f0ff, #ffe6f2, #fff6c9);
+    font-family: "Comic Sans MS", cursive;
+}
+
+
+/* Tarjeta principal */
+.card {
+    position: relative;
+    background: rgba(255,255,255,0.85);
+    width: 600px;
+    padding: 50px;
+    text-align: center;
+    border-radius: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    animation: entrada 1.5s ease;
+    border: 4px dashed #b9a7ff;
+}
+
+
+/* Título */
+h1 {
+    color: #8c6cff;
+    font-size: 50px;
+    margin: 10px;
+    text-shadow: 3px 3px #ddd4ff;
+}
+
+
+/* Frase */
+p {
+    font-size: 30px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+/* Emojis grandes */
+.emoji {
+    font-size: 55px;
+    animation: flotando 2s infinite;
+}
+
+
+/* Texto debajo */
+.boton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ffd86b;
+    border-radius: 30px;
+    color: #555;
+    font-size: 20px;
+    box-shadow: 0 5px 15px #ddd;
+}
+
+
+/* Animaciones */
+@keyframes entrada {
+    from {
+        opacity:0;
+        transform: translateY(80px) scale(.8);
+    }
+    to {
+        opacity:1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+@keyframes flotando {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* Decoraciones flotantes */
+.decoracion {
+    position:absolute;
+    font-size:35px;
+    animation:mover 5s infinite;
+}
+
+
+@keyframes mover {
+    50% {
+        transform:translateY(-30px) rotate(15deg);
+    }
+}
+
+
+/* Estrellas */
+.estrella {
+    position:absolute;
+    font-size:25px;
+    animation: brillo 2s infinite;
+}
+
+
+@keyframes brillo {
+    50% {
+        opacity:.3;
+        transform:scale(1.4);
+    }
+}
+
+
+/* Nubes */
+.nube {
+    position:absolute;
+    font-size:80px;
+    opacity:.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- Decoraciones del fondo -->
+
+<div class="nube" style="top:5%; left:5%;">☁️</div>
+<div class="nube" style="bottom:5%; right:5%;">☁️</div>
+
+
+<div class="decoracion" style="top:12%; left:20%;">🌸</div>
+<div class="decoracion" style="top:18%; right:18%;">🦋</div>
+<div class="decoracion" style="bottom:18%; left:15%;">🐰</div>
+<div class="decoracion" style="bottom:15%; right:20%;">🌈</div>
+<div class="decoracion" style="top:40%; left:5%;">⭐</div>
+<div class="decoracion" style="bottom:40%; right:5%;">🍄</div>
+
+
+<div class="estrella" style="top:20%; left:40%;">✨</div>
+<div class="estrella" style="top:30%; right:40%;">⭐</div>
+<div class="estrella" style="bottom:25%; left:45%;">🌟</div>
+
+
+
+<!-- Tarjeta -->
+
+<div class="card">
+
+    <div class="emoji">🌙✨</div>
+
+    <h1>LETIZIA MONSERRAT</h1>
+
+    <p>
+        LÓPEZ MACIAS
+    </p>
+
+    <div class="boton">
+        🌸 I see you 🌸
+    </div>
+
+    <div class="emoji">
+        🌸🦋
+    </div>
+
+</div>
+
+
+</body>
+</html>
